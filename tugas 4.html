@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Biodata</title>
+</head>
+<body>
+  <form>
+    <table>
+      <tr>
+        <td>Nama</td>
+        <td>:</td>
+        <td><input type="text" name="nama" required></td>
+      </tr>
+      <tr>
+        <td>Alamat</td>
+        <td>:</td>
+        <td><input type="text" name="alamat" required></td>
+      </tr>
+      <tr>
+        <td>Kota</td>
+        <td>:</td>
+        <td><input type="text" name="kota" required></td>
+      </tr>
+      <tr>
+        <td>Telp</td>
+        <td>:</td>
+        <td><input type="text" name="telp" required></td>
+      </tr>
+      <tr>
+        <td>Jenis Kelamin</td>
+        <td>:</td>
+        <td>
+          <input type="radio" name="jk" value="Pria" required>Pria
+          <input type="radio" name="jk" value="Wanita">Wanita
+        </td>
+      </tr>
+      <tr>
+        <td>Hoby</td>
+        <td>:</td>
+        <td>
+          <input type="checkbox" name="hobi" value="Musik">Musik
+          <input type="checkbox" name="hobi" value="Olahraga">Olahraga
+          <input type="checkbox" name="hobi" value="Jalan">Jalan
+        </td>
+      </tr>
+      <tr>
+        <td>Agama</td>
+        <td>:</td>
+        <td>
+          <select name="agama" required>
+            <option value="">--Pilih Agama--</option>
+            <option>Islam</option>
+            <option>Kristen</option>
+            <option>Katolik</option>
+            <option>Hindu</option>
+            <option>Buddha</option>
+            <option>Konghucu</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Asal Sekolah</td>
+        <td>:</td>
+        <td><input type="text" name="sekolah" required></td>
+      </tr>
+      <tr>
+        <td>Jurusan</td>
+        <td>:</td>
+        <td><input type="text" name="jurusan" required></td>
+      </tr>
+      <tr>
+        <td colspan="3">
+          <input type="submit" value="Kirim">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
